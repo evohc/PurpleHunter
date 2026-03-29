@@ -1,0 +1,5 @@
+LIBRARY purplehunter
+EXPORTS
+    DebugExtensionInitialize
+    DebugExtensionUnInitialize
+    purplescan
